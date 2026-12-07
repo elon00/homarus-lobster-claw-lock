@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms homarus_lobster_claw_lock_reentrancy_blocked
+#print axioms homarus_lobster_claw_lock_underpaid_rejected
+#print axioms homarus_lobster_claw_lock_zero_owner_rejected
+#print axioms homarus_lobster_claw_lock_mint_preserves_cap
+#print axioms homarus_lobster_claw_lock_mint_conserves_supply_diff
+end LeanVerify
